@@ -1,0 +1,113 @@
+.how-it-works {
+   margin-bottom: 197px !important;
+
+   @include respond($desctop){
+      margin-bottom: 120px !important;
+   }
+
+   @include respond($tablet-l){
+      margin-bottom: 80px !important;
+   }
+
+   @include respond($tablet){
+      margin-bottom: 40px !important;
+   }
+
+   &__container {}
+
+   &__body {}
+
+   &__header {}
+
+   &__title {}
+
+   &__text {}
+
+   &__items {
+      display: flex;
+      justify-content: center;
+      column-gap: 20px;
+
+      @include respond($tablet){
+         flex-direction: column;
+         align-items: center;
+         column-gap: 0;
+         row-gap: 30px;
+      }
+   }
+
+   &__item {}
+}
+
+.how-it-works-item {
+   max-width: 381px;
+
+   &:first-child {
+      .how-it-works-item__image-number {
+         padding-left: 24px;
+
+         @include respond($tablet-l){
+            padding-left: 19px;
+         }
+      }
+   }
+
+   &__image {
+      position: relative;
+      padding-bottom: 45px;
+      margin-bottom: 30px;
+
+      @include respond($tablet-l){
+       padding-bottom: 40px;  
+       margin-bottom: 20px;
+      }
+
+      & img {
+         max-width: 100%;
+         border-radius: 10px;
+      }
+
+   }
+
+   &__image-number {
+      display: inline-block;
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translate(-50%, 0);
+      width: 90px;
+      height: 90px;
+      padding-top: 17px;
+      padding-left: 21px;
+      background: #111111;
+      color: #fff;
+      border-radius: 50%;
+      border: 15px solid #fff;
+
+      font-weight: 700;
+      font-size: 24px;
+      line-height: 1;
+
+      @include respond($tablet-l){
+         width: 80px;
+         height: 80px;
+         padding-top: 13px;
+         padding-left: 16px;
+         font-size: 22px;
+      }
+   }
+
+   &__info {
+      text-align: center;
+   }
+
+   &__title {
+      margin-bottom: 10px;
+   }
+
+   &__text {
+      font-size: 18px;
+      line-height: 156%;
+      color: $font-color1;
+   }
+}

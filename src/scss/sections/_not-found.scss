@@ -1,0 +1,29 @@
+.not-found {
+   width: 100%;
+   height: 100vh;
+   overflow: hidden;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+
+   &__body {}
+
+   &__title {
+      color: $font-color;
+      margin-bottom: 8px;
+
+      & span {
+         display: inline-block;
+         margin-right: 20px;
+         transform: translateY(-8px);
+      }
+   }
+
+   &__text {
+      text-transform: capitalize;
+      font-size: 18px;
+      font-weight: 500;
+      margin-bottom: 30px;
+   }
+}

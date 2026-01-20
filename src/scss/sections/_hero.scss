@@ -1,0 +1,83 @@
+.hero {
+   background: url(../img/sections/hero/hero-bg.jpg);
+   background-size: cover;
+   background-repeat: no-repeat;
+   display: block;
+
+   @include respond($tablet){
+      background: #DFE9F4;
+   }
+
+   &__container {}
+
+   &__body {
+      padding: 140px 0;
+      display: flex;
+      justify-content: flex-end;
+
+      @include respond($desctop){
+         padding: 40px 0;
+      }
+
+      @include respond($tablet-l){
+         justify-content: center;
+         align-items: center;
+         padding: 30px 0;
+      }
+
+      @include respond($tablet){
+         padding: 40px 0;
+         justify-content: center;
+      }
+   }
+
+   &__content {
+      max-width: 643px;
+      padding: 37px 15px 41px 69px;
+      background: #DFE9F4;
+      border-radius: 10px;
+
+      @include respond($tablet){
+         max-width: 100%;
+         padding: 0;
+         text-align: center;
+      }
+   }
+
+   &__content-body {
+      > * {
+         margin-bottom: 20px;
+
+         @include respond($tablet){
+            margin-bottom: 12px;
+         }
+      }
+   }
+
+   &__sub-title {
+      display: inline-block;
+      font-weight: 600;
+      letter-spacing: 0.19em;
+      color: $font-color1;
+
+      @include respond($tablet){
+         font-size: 14px;
+      }
+   }
+
+   &__title {}
+
+   &__description {
+      margin-bottom: 30px;
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 217%;
+
+      @include respond($tablet){
+         margin-bottom: 20px;
+         font-size: 16px;
+      }
+   }
+
+   &__button {}
+}

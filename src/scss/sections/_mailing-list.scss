@@ -1,0 +1,76 @@
+.mailing-list {
+   padding: 60px 0;
+   margin-bottom: 0 !important;
+   background: $primary-bg-color;
+
+   @include respond($tablet){
+      padding: 40px 0;
+   }
+
+   &__container {}
+
+   &__body {}
+
+   &__header {}
+
+   &__title {}
+
+   &__text {
+      max-width: 500px;
+      color: $font-color1;
+   }
+
+   &__form-wrapper {
+      display: flex;
+      justify-content: center;
+   }
+
+   &__email-form {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      @include respond($tablet){
+         flex-direction: column;
+      }
+   }
+
+   &__input {
+      padding: 25px;
+      background: #fff;
+      border: 1px solid $primary-color;
+      border-right: none;
+      border-radius: 3px 0 0 3px;
+      height: 100%;
+      width: 27.75%;
+      // min-width: 200px;
+
+      @include respond($tablet){
+         border-right: 1px solid $primary-color;
+         border-radius: 3px;
+         width: 80%;
+         text-align: center;
+      }
+
+      color: #011C42;
+      :placeholder-shown {
+         color: rgba($color: #011c42, $alpha: .3);
+      }
+      
+   }
+
+   &__button {
+      border-radius: 3px;
+      transform: translateX(-2px);
+      border: 1px solid #011C42;
+      text-transform: none;
+      padding: 25.5px 45px;
+
+      @include respond($tablet){
+         width: 80%;
+         transform: translate(0, -2px);
+         text-align: center;
+      }
+   }
+}

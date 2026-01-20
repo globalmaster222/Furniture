@@ -1,0 +1,102 @@
+.h1-title {
+   font-weight: 700;
+   font-size: 52px;
+   line-height: 125%;
+   color: $primary-color;
+
+   @include respond($tablet){
+         font-size: 42px;
+      }
+}
+
+.h2-title {
+   font-weight: 700;
+   font-size: 32px;
+
+   @include respond($tablet){
+      font-size: 28px;
+   }
+
+   @include respond($mobile-l){
+         font-size: 24px;
+      }
+}
+
+.h3-title {
+   font-weight: 700;
+   font-size: 24px;
+}
+
+.section-header {
+   margin-bottom: 50px;
+
+   &__body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+   }
+
+   &__title {
+      display: inline-block;
+      margin-bottom: 20px;
+      max-width: 800px;
+   }
+
+   &__text {
+      display: inline-block;
+      font-size: 20px;
+      line-height: 1.5;
+      max-width: 1000px;
+
+      @include respond($tablet){
+         font-size: 18px;
+      }
+   }
+}
+
+.button {
+   display: inline-block;
+   padding: 24px 57px;
+   background: $primary-color;
+   color: #fff;
+   border-radius: 50px;
+   cursor: pointer;
+   transition: all .3s;
+
+   font-weight: 700;
+   text-transform: uppercase;
+
+   @include respond($tablet){
+      padding: 20px 49px;
+   }
+
+   &_large {
+      padding: 25px 72px;
+
+      @include respond($tablet){
+         padding: 21px 63px;
+      }
+   }
+
+   &:hover {
+      opacity: .7;
+   }
+   &:active {
+      opacity: 1;
+   }
+}
+
+.link {
+   transition: all .3s;
+   cursor: pointer;
+
+   &:hover {
+      opacity: .7;
+   }
+
+   &:active {
+      opacity: 1;
+   }
+}
+

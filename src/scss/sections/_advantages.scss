@@ -1,0 +1,53 @@
+.advantages {
+   background: $primary-bg-color;
+
+		&__container {
+		}
+
+		&__body {
+         padding: 48px 0;
+		}
+
+		&__items {
+         display: flex;
+         justify-content: space-between;
+         align-items: center;
+         column-gap: 35px;
+
+         @include respond($tablet-l){
+            flex-wrap: wrap;
+            justify-content: center;
+            row-gap: 45px;
+         }
+		}
+
+		&__item {
+		}
+}
+.item-advantages {
+   display: flex;
+   align-items: center;
+   column-gap: 27px;
+
+		&__image {
+
+         @include respond($tablet){
+            max-width: 55px;
+         }
+
+         & img {
+            width: 100%;;
+         }
+		}
+
+		&__info {
+		}
+
+		&__title {
+         font-weight: 600;
+         margin-bottom: 6px;
+		}
+
+		&__text {
+		}
+}

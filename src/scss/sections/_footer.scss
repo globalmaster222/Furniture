@@ -1,0 +1,69 @@
+.footer {
+   background: #03344F;
+   padding: 60px 0 90px 0;
+   color: #fff;
+
+   @include respond($tablet){
+      padding: 40px 0;
+   }
+
+   &__container {}
+
+   &__body {
+      display: flex;
+      column-gap: 23px;
+
+       @include respond($tablet-m){
+         flex-direction: column;
+         row-gap: 40px;
+      }
+
+      @include respond($tablet){
+         align-items: center;
+         text-align: center;
+      }
+   }
+
+   &__info {
+      max-width: 400px;
+   }
+
+   &__title {
+      margin-bottom: 34px;
+
+      @include respond($tablet){
+         margin-bottom: 14px;
+      }
+   }
+
+   &__text {
+      margin-bottom: 21px;
+      line-height: 219%;
+   }
+
+   &__follow-us {}
+
+   &__follow-link {}
+
+   &__instagram-shop {}
+
+   &__shop-title {
+      margin-bottom: 23px;
+   }
+
+   &__shop-link {}
+
+   &__images {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 21px;
+
+      @include respond($tablet){
+         justify-content: center;
+      }
+
+      & img {
+         max-width: 100%;
+      }
+   }
+}

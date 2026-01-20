@@ -1,0 +1,97 @@
+.beautify-space {
+   background: $primary-bg-color;
+
+   &__container {}
+
+   &__body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      column-gap: 62px;
+      padding: 60px 0;
+      
+      @include respond($tablet-m){
+         justify-content: flex-start;
+         position: relative;
+         padding: 88.25px 0;
+      }
+
+      @include respond($mobile-l){
+         padding: 40px 0;
+      }
+   }
+
+   &__info {
+      max-width: 514px;
+
+      @include respond($tablet-m){
+         position: relative;
+         z-index: 3;
+      }
+
+      @include respond($mobile-l){
+         text-align: center;
+      }
+   }
+
+   &__title {
+      margin-bottom: 20px;
+   }
+
+   &__text {
+      margin-bottom: 30px;
+      font-size: 20px;
+      line-height: 195%;
+      color: $font-color1;
+   }
+
+   &__button {}
+
+   &__image {
+      position: relative;
+
+      @include respond($tablet-m){
+         position: absolute;
+         top: 20px;
+         right: 0;
+         opacity: .2;
+      }
+
+      @include respond($mobile-l){
+         display: none;
+      }
+
+      &::before {
+         content: '';
+         width: 372px;
+         height: 372px;
+         position: absolute;
+         top: 50%;
+         right: -68px;
+         transform: translateY(-50%);
+         border-radius: 50%;
+         background: #09513B;
+
+         @include respond($tablet-l){
+            width: 286px;
+            height: 286px;
+            right: -44px;
+         }
+
+         @include respond($tablet-m){
+            display: none;
+         }
+      }
+
+      & img {
+         max-width: 100%;
+         border-radius: 60px 10px 60px 10px;
+         position: relative;
+         z-index: 2;
+
+         @include respond($tablet-m){
+            max-height: 400px;
+         }
+      }
+   }
+}
